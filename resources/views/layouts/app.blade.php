@@ -6,8 +6,10 @@
 
     <title>@yield('title') - SIMPel</title>
 
+    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -76,6 +78,19 @@
             color: #8e174d !important;
             border-color: #edbfd0 !important;
         }
+
+        /* --- TAMBAHAN CSS UNTUK RESPONSIVE --- */
+        @media (max-width: 767.98px) {
+            .sidebar {
+                min-height: auto; /* Di HP, tinggi sidebar menyesuaikan konten */
+                border-right: none;
+                border-bottom: 1px solid #f3c5d6;
+                margin-bottom: 20px;
+            }
+            .content {
+                padding: 15px; /* Padding lebih kecil di HP */
+            }
+        }
     </style>
 </head>
 
@@ -109,8 +124,7 @@
 
             @auth
                 <div class="d-flex align-items-center gap-3 ms-auto">
-
-                    <span class="text-white">
+                    <span class="text-white d-none d-sm-inline">
                         {{ auth()->user()->name }}
                         ({{ ucfirst(auth()->user()->role) }})
                     </span>
@@ -121,7 +135,6 @@
                             Logout
                         </button>
                     </form>
-
                 </div>
             @endauth
 
@@ -131,8 +144,9 @@
     <div class="container-fluid">
         <div class="row">
 
-            <!-- SIDEBAR -->
-            <div class="col-md-2 sidebar">
+            <!-- SIDEBAR (RESPONSIVE) -->
+            <!-- col-12 untuk HP, col-md-2 untuk Laptop -->
+            <div class="col-12 col-md-2 sidebar">
 
                 <h6 class="fw-bold mb-3 sidebar-title">
                     MENU UTAMA
@@ -192,8 +206,9 @@
 
             </div>
 
-            <!-- KONTEN -->
-            <div class="col-md-10 content">
+            <!-- KONTEN (RESPONSIVE) -->
+            <!-- col-12 untuk HP, col-md-10 untuk Laptop -->
+            <div class="col-12 col-md-10 content">
 
                 @if(session('success'))
                     <div class="alert alert-success">
