@@ -5,8 +5,10 @@
 @section('content')
 
 <style>
+    
+<style>
     .welcome-box {
-        background: linear-gradient(135deg, #70243f, #56316f);
+        background: linear-gradient(135deg, #e73575, #8e174d);
         color: white;
         padding: 30px;
         border-radius: 15px;
@@ -41,21 +43,56 @@
         margin-top: 10px;
     }
 
+    /* Warna garis card */
     .card-siswa {
-        border-left: 5px solid #0d6efd;
+        border-left: 5px solid #e73575;
     }
 
     .card-guru {
-        border-left: 5px solid #198754;
+        border-left: 5px solid #bd2864;
     }
 
     .card-pembelajaran {
-        border-left: 5px solid #ffc107;
+        border-left: 5px solid #8e174d;
+    }
+
+    /* Warna seluruh tombol dashboard */
+    .dashboard-card .btn {
+        background: #e73575;
+        border-color: #e73575;
+        color: white;
+    }
+
+    .dashboard-card .btn:hover {
+        background: #8e174d;
+        border-color: #8e174d;
+        color: white;
     }
 
     .dashboard-card a {
         text-decoration: none;
     }
+
+
+/* Samakan warna ketiga tombol Dashboard */
+.dashboard-card .btn-primary,
+.dashboard-card .btn-success,
+.dashboard-card .btn-warning {
+    background-color: #e73575 !important;
+    border-color: #e73575 !important;
+    color: #ffffff !important;
+}
+
+/* Efek ketika tombol disentuh */
+.dashboard-card .btn-primary:hover,
+.dashboard-card .btn-success:hover,
+.dashboard-card .btn-warning:hover {
+    background-color: #8e174d !important;
+    border-color: #8e174d !important;
+    color: #ffffff !important;
+}
+
+
 </style>
 
 <div class="container-fluid">
