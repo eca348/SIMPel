@@ -6,14 +6,14 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use App\Models\Guru;
 
-class Pembelajaran extends Model
+class pembelajaran extends Model
 {
     use HasFactory;
 
-    protected $table = 'Pembelajaran';
+    protected $table = 'pembelajaran';
 
     protected $fillable = [
-        'nama_Pelajaran',
+        'nama_pelajaran',
         'guru_id',
         'kelas',
         'hari',
