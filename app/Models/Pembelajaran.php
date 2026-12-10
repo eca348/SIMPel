@@ -10,10 +10,10 @@ class Pembelajaran extends Model
 {
     use HasFactory;
 
-    protected $table = 'pembelajaran';
+     protected $table = 'pembelajaran';
 
     protected $fillable = [
-        'nama_pelajaran',
+        'nama_Pelajaran',
         'guru_id',
         'kelas',
         'hari',
